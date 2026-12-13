@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=17",
-  "notes": "修复选中跳到最后一部；波浪动画重做大卡片选中上升邻居渐低不缩小；背景羽化融合主海报；可选TMDB横版海报Key；接口横幅图优先；静置5秒全屏；简介兜底；检查更新有反馈",
-  "sha256": "a15475bbb747f2aa8e1d99675c89d49d1b4261d8b5b6a8c7f67f6d88007ab506"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=18",
+  "notes": "TMDB横版大屏海报已内置，开箱即用不用填密钥；国产剧横版剧照全屏铺满；评分简介类型自动补全；匹配不到回退主海报羽化",
+  "sha256": "ff3170f5b0eb8e2a8689b94a6792d5065df1976ce5c14920ade3c068c454ed19"
 }
