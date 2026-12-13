@@ -1,7 +1,7 @@
 {
-  "versionCode": 26,
-  "versionName": "3.5",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=26",
-  "notes": "TMDB双主机自动切换(api.tmdb.org备用)+设置显示联网状态；收藏/历史改海报墙网格；静置10秒全屏、10秒轮播交叉淡入不闪；标题简介播放同步缩小；精选推荐改今天看什么",
-  "sha256": "f70593d3e081ecafe574bf29f0e7c876ba5d174fc1e0ba2cd0a04ae36afc5319"
+  "versionCode": 27,
+  "versionName": "3.6",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=27",
+  "notes": "分类加载预取前12部TMDB元数据/剧名Logo/横版海报并持久缓存，切换原子同步不延迟；英雄区整体下移不拥挤；静置全屏剧名Logo与海报同步；评分MOVIE DB青色徽标；上键到播放/接口保留选中不跳第一部，标题单槽互斥不重叠；背景底部强渐变海报排清晰；选中海报明亮全彩上浮，未选中淡化降饱和",
+  "sha256": "20a4ddff0ebbc25aca1cc21c94c0d450c6dc3db6b5f993383be59670a2e4f671"
 }
