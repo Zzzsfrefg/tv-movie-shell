@@ -1,0 +1,53 @@
+name: build-v7
+on:
+  push:
+    paths: [".github/workflows/build-v7.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Clone upstream and brand
+        run: |
+          git clone https://github.com/FongMi/TV.git upstream
+          cd upstream
+          git checkout e31a664b0fe55dcce2a60de711247c4599d6168d
+          sed -i 's/applicationId "com.fongmi.android.tv"/applicationId "com.hg.tvmovie"/' app/build.gradle
+          sed -i -E 's/versionCode [0-9]+/versionCode 46/' app/build.gradle
+          sed -i -E 's/versionName "[^"]*"/versionName "7.0"/' app/build.gradle
+          sed -i '0,/enable = true/s//enable = false/' app/build.gradle
+          sed -i -E 's#(<string name="app_name">)[^<]*(</string>)#\1极简影视\2#' app/src/main/res/values/strings.xml app/src/main/res/values-zh-rCN/strings.xml app/src/main/res/values-zh-rTW/strings.xml
+          printf 'Based on FongMi/TV (GPL-3.0). Source: https://github.com/FongMi/TV\n' > app/src/main/assets/GPL-NOTICE.txt
+          grep -E 'applicationId|versionCode|versionName' app/build.gradle | head -3
+      - name: Signing placeholder and SDK
+        run: |
+          cd upstream
+          keytool -genkeypair -keystore /tmp/debug.keystore -alias debug -keyalg RSA -keysize 2048 -validity 365 -storepass android -keypass android -dname "CN=debug"
+          printf 'sdk.dir=%s\nstoreFile=/tmp/debug.keystore\nkeyAlias=debug\nstorePassword=android\n' "$ANDROID_HOME" > local.properties
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" "build-tools;37.0.0" || true
+      - name: Build leanback release
+        run: |
+          cd upstream
+          ./gradlew :app:assembleLeanbackRelease --no-daemon -x lint
+          find app/build/outputs/apk -name '*.apk' -exec ls -lh {} \;
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tvmovie-v7-unsigned
+          path: upstream/app/build/outputs/apk/**/*.apk
+      - name: Push APK parts to v7-artifact branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          APK=$(find upstream/app/build/outputs/apk -name '*.apk' | head -1)
+          mkdir -p out && cp "$APK" out/TvMovie-v7.0-unsigned.apk
+          cd out && base64 -w0 TvMovie-v7.0-unsigned.apk > apk.b64 && split -b 2M -d -a 2 apk.b64 part && rm apk.b64 TvMovie-v7.0-unsigned.apk && ls -lh
+          git init -b v7-artifact && git config user.name ci && git config user.email ci@github.com
+          git add -A && git commit -m "v7.0 unsigned apk parts $GITHUB_RUN_ID"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" v7-artifact
