@@ -1,7 +1,21 @@
 {
-  "versionCode": 41,
-  "versionName": "5.0",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=41",
-  "notes": "扫码登录后播放修复：Cookie多处同步+爬虫重初始化，百度/哔哩扫码，假选项清除",
-  "sha256": "45f2aa1d12ed1aa4e089c42289ba2e4e1715530ca358f3d4c053024313e4d689"
+  "versionCode": 43,
+  "versionName": "6.1",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part01?v=43",
+  "parts": [
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part01?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part02?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part03?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part04?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part05?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part06?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part07?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part08?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part09?v=43",
+    "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64.part10?v=43"
+  ],
+  "notes": "更新改分片下载，包变大也能电视直接更新，不用手动安装。",
+  "sha256": "c7b7f4f77d1e190fa39a2dc9b0cade099b5c3527ffce338a8a782fe9a8531365",
+  "size": 14448024,
+  "b64Size": 19264032
 }
