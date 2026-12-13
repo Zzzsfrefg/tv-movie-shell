@@ -1,7 +1,7 @@
 {
   "versionCode": 36,
   "versionName": "4.5",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=36",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=36",
   "notes": "接口切换/配置中心空指针根治：新增Application静态上下文（TVBox方式），Init.context永不为空；宿主catvod App父类加载；上下文注入改可赋值类型全覆盖；切换站点重新初始化",
   "sha256": "13b98fe2a87e2a26a8a87c039db1bf66237705ae7e0220c2eddb26b7e7f14d90"
 }
