@@ -1,7 +1,7 @@
 {
-  "versionCode": 33,
-  "versionName": "4.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=33",
-  "notes": "配置中心闪退修复：爬虫弹窗改用前台Activity上下文（扫码配置弹窗正常显示关闭），弹窗/后台异常拦截不闪退；详情上键直接打开封面弹窗，左边大海报右边完整简介可滚动，返回键关闭",
-  "sha256": "3d49cd911fc4a6d588132878543761e2ba450cb20b228075c2022f48c35a1e06"
+  "versionCode": 34,
+  "versionName": "4.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=34",
+  "notes": "配置中心与接口切换修复+TVBox兼容：爬虫上下文全面注入（jar Init/Proxy/静态字段/setter每次调用刷新），配置中心分类网格正常打开配网盘；切换接口不再卡住；聚合配置全识别：站点自带jar、parses解析、lives/doh/proxy/rules识别应用，新增Prefers宿主API存网盘登录",
+  "sha256": "8f22c0c8213fdedf146308234be2d623471ddc287680ef5d5af2f22071ca1b7c"
 }
