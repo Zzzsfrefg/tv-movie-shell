@@ -1,7 +1,7 @@
 {
-  "versionCode": 37,
-  "versionName": "4.6",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=37",
-  "notes": "全屏轮播左右键手动切换+自动轮播并存（确认播放、其他键返回）；更新源改 raw 优先、jsDelivr 仅兜底（CDN 缓存旧包导致下载两遍/校验失败）",
-  "sha256": "65c9049fb15c1b4e51742917509a2ccc87461d339ed0043c2a4327b42137c429"
+  "versionCode": 38,
+  "versionName": "4.7",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=38",
+  "notes": "配置中心闪退根治：App前台Activity追踪+崩溃隔离重启、actionContent动作分发（扫码登录）、Dialog二维码桥、Proxy局域网地址",
+  "sha256": "29280ec1add6290a35a75c489e18f70ec2c2a39a4762c77aaa2855298ae28ecf"
 }
