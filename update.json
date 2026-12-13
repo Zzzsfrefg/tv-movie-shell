@@ -1,7 +1,7 @@
 {
-  "versionCode": 25,
-  "versionName": "3.4",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=25",
-  "notes": "更新下载校验失败自动换源重试：镜像缓存旧包校验不符时自动切备用源下载，不再直接报错",
-  "sha256": "02a006357c680866dc53d12bb9b9f94dd02c720d799485e0ab0c41aaeaee0c3c"
+  "versionCode": 26,
+  "versionName": "3.5",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=26",
+  "notes": "TMDB双主机自动切换(api.tmdb.org备用)+设置显示联网状态；收藏/历史改海报墙网格；静置10秒全屏、10秒轮播交叉淡入不闪；标题简介播放同步缩小；精选推荐改今天看什么",
+  "sha256": "f70593d3e081ecafe574bf29f0e7c876ba5d174fc1e0ba2cd0a04ae36afc5319"
 }
