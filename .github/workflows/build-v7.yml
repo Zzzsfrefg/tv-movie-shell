@@ -26,6 +26,7 @@ jobs:
           sed -i '0,/enable = true/s//enable = false/' app/build.gradle
           sed -i -E 's#(<string name="app_name">)[^<]*(</string>)#\1极简影视\2#' app/src/main/res/values/strings.xml app/src/main/res/values-zh-rCN/strings.xml app/src/main/res/values-zh-rTW/strings.xml
           printf 'Based on FongMi/TV (GPL-3.0). Source: https://github.com/FongMi/TV\n' > app/src/main/assets/GPL-NOTICE.txt
+          sed -i 's/compileSdk = "37"/compileSdk = "36"/; s/targetSdk = "37"/targetSdk = "36"/; s/buildTools = "37.0.0"/buildTools = "36.0.0"/' gradle/libs.versions.toml
           grep -E 'applicationId|versionCode|versionName' app/build.gradle | head -3
       - name: Signing placeholder and SDK
         run: |
@@ -33,7 +34,7 @@ jobs:
           keytool -genkeypair -keystore /tmp/debug.keystore -alias debug -keyalg RSA -keysize 2048 -validity 365 -storepass android -keypass android -dname "CN=debug"
           printf 'sdk.dir=%s\nstoreFile=/tmp/debug.keystore\nkeyAlias=debug\nstorePassword=android\n' "$ANDROID_HOME" > local.properties
           yes | sdkmanager --licenses > /dev/null || true
-          sdkmanager "platforms;android-37" "build-tools;37.0.0"
+          sdkmanager "platforms;android-36" "build-tools;36.0.0" || sdkmanager --list | head -50
       - name: Build leanback release
         run: |
           cd upstream
