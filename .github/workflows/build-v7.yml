@@ -14,6 +14,7 @@ jobs:
         with:
           distribution: temurin
           java-version: "21"
+      - uses: android-actions/setup-android@v3
       - name: Clone upstream and brand
         run: |
           git clone https://github.com/FongMi/TV.git upstream
@@ -31,12 +32,19 @@ jobs:
           cd upstream
           keytool -genkeypair -keystore /tmp/debug.keystore -alias debug -keyalg RSA -keysize 2048 -validity 365 -storepass android -keypass android -dname "CN=debug"
           printf 'sdk.dir=%s\nstoreFile=/tmp/debug.keystore\nkeyAlias=debug\nstorePassword=android\n' "$ANDROID_HOME" > local.properties
-          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" "platforms;android-37" "build-tools;37.0.0" || true
+          yes | sdkmanager --licenses > /dev/null || true
+          sdkmanager "platforms;android-37" "build-tools;37.0.0"
       - name: Build leanback release
         run: |
           cd upstream
-          ./gradlew :app:assembleLeanbackRelease --no-daemon -x lint
+          set -o pipefail
+          ./gradlew :app:assembleLeanbackRelease --no-daemon -x lint --stacktrace 2>&1 | tee /tmp/build.log
           find app/build/outputs/apk -name '*.apk' -exec ls -lh {} \;
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-log
+          path: /tmp/build.log
       - uses: actions/upload-artifact@v4
         with:
           name: tvmovie-v7-unsigned
