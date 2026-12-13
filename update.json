@@ -1,7 +1,7 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=19",
-  "notes": "修复检查更新没反应：后台任务通道修复，简介加载一并恢复；更新改走国内CDN更快更稳，失败自动换备用源并提示原因",
-  "sha256": "c5ab2d8659d12e2dfdafc1447341f435a757ba44d7bf03d9556c60b7fa4632fe"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=20",
+  "notes": "安全修复：移除内置TMDB密钥，改为扫码导入只存电视本机；设置显示已设置/末4位，可清除，导入自动验证",
+  "sha256": "696c937da10d0aa32139919699121fb6a450fe6a57e1760f5196da7dab4a030c"
 }
