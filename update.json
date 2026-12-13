@@ -1,7 +1,7 @@
 {
-  "versionCode": 15,
-  "versionName": "2.4",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=15",
-  "notes": "修复打开一会儿闪退：降低海报内存、单张背景图、后台异常保护、崩溃自动恢复；大屏海报按屏幕适配铺满、带剧名主海报、约6.5张海报一排",
-  "sha256": "19680fdb1208ab20c58ceb1dd015d84becb75901300e27f081d2246837429da7"
+  "versionCode": 16,
+  "versionName": "2.5",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=16",
+  "notes": "大屏海报无缝铺满去掉刀切拼图；焦点不再跳到最后一部；选中海报完整可见；简介超时兜底；英雄区下移排版平衡；分类栏展开蓝胶囊/收起光晕区分；海报去黑框蓝细边；分类切换即时响应停稳加载",
+  "sha256": "6eab1ad597ff64b4d36ec0aa335068c60da856d6cbcfdad2ea76241fc0afc775"
 }
