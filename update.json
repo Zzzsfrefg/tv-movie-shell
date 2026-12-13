@@ -1,7 +1,7 @@
 {
-  "versionCode": 30,
-  "versionName": "3.9",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=30",
-  "notes": "封面空白修复（负缓存缩短、可见重试绕过、图片池扩容）；接口小栏缩小；主页去掉立即播放按钮和小字提示，剧名艺术字和简介下调，今天看什么徽标放大艺术字；海报上键直达接口；静置全屏确认键直接播放；详情加载重试兜底、背景铺满整页、海报兜底填充",
-  "sha256": "6d41219801d20c3de1b2fe492dabbbec00151d8183cd6ea1a5895fb4c0152263"
+  "versionCode": 31,
+  "versionName": "4.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=31",
+  "notes": "详情上键选中封面看全部简介；选中亮蓝填充白边、未选中深灰，选中海报粗亮边，分辨清晰；海报背景高清解码不再模糊；剧名简介整体明显下移；今天看什么去掉玻璃框改大号艺术字；切换分类双邻居预取封面、缓存秒开不重载；配置中心等占位站点不支持打开友好提示不闪退",
+  "sha256": "7dc48f890827364c2dd932aba5206da4d1e729fbf2e0c28f90584a40f9d3ae75"
 }
