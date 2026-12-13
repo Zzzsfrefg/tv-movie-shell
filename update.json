@@ -1,7 +1,7 @@
 {
-  "versionCode": 23,
-  "versionName": "3.2",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=23",
-  "notes": "TMDB密钥验证改搜索接口，网络超时也保存；详情页切线路不闪屏、背景用大屏海报；静置5秒全屏并轮播下一部带简介；立即播放下移不拥挤；大屏海报预取邻居跟随更快",
-  "sha256": "dce6e4b46e7d956970bd4b6a7019a3f508a440b483550122a8544e71c5ec9477"
+  "versionCode": 24,
+  "versionName": "3.3",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=24",
+  "notes": "爬虫/本地代理只初始化一次，不再加载两遍、加载完闪退；顶部细小「正在准备接口」提示自动消失；首页防重复加载",
+  "sha256": "f6f05da06faf1c7cf5de6886c9b549f4fc552ed5d392606cafd4ff26af18b08c"
 }
