@@ -1,7 +1,7 @@
 {
-  "versionCode": 32,
-  "versionName": "4.1",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=32",
-  "notes": "今天看什么换真艺术字体（马善政书法子集内置）；封面四线程加载、背景剧名缓存优先切换跟手；搜索修复：爬虫快速搜索加多站点兜底；详情选中封面简介全展开可滚动；配置中心/网盘中心可正常打开做网盘扫码登录配置",
-  "sha256": "2b72661955b228c3c9beb083bdcf3e0ce0db76073de34ab9bf34dfa00727efce"
+  "versionCode": 33,
+  "versionName": "4.2",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=33",
+  "notes": "配置中心闪退修复：爬虫弹窗改用前台Activity上下文（扫码配置弹窗正常显示关闭），弹窗/后台异常拦截不闪退；详情上键直接打开封面弹窗，左边大海报右边完整简介可滚动，返回键关闭",
+  "sha256": "3d49cd911fc4a6d588132878543761e2ba450cb20b228075c2022f48c35a1e06"
 }
