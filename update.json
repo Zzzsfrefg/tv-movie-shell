@@ -1,7 +1,7 @@
 {
-  "versionCode": 36,
-  "versionName": "4.5",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=36",
-  "notes": "接口切换/配置中心空指针根治：新增Application静态上下文（TVBox方式），Init.context永不为空；宿主catvod App父类加载；上下文注入改可赋值类型全覆盖；切换站点重新初始化",
-  "sha256": "13b98fe2a87e2a26a8a87c039db1bf66237705ae7e0220c2eddb26b7e7f14d90"
+  "versionCode": 37,
+  "versionName": "4.6",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=37",
+  "notes": "全屏轮播左右键手动切换+自动轮播并存（确认播放、其他键返回）；更新源改 raw 优先、jsDelivr 仅兜底（CDN 缓存旧包导致下载两遍/校验失败）",
+  "sha256": "65c9049fb15c1b4e51742917509a2ccc87461d339ed0043c2a4327b42137c429"
 }
