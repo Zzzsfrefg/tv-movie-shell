@@ -1,7 +1,7 @@
 {
-  "versionCode": 38,
-  "versionName": "4.7",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=38",
-  "notes": "配置中心闪退根治：App前台Activity追踪+崩溃隔离重启、actionContent动作分发（扫码登录）、Dialog二维码桥、Proxy局域网地址",
-  "sha256": "29280ec1add6290a35a75c489e18f70ec2c2a39a4762c77aaa2855298ae28ecf"
+  "versionCode": 39,
+  "versionName": "4.8",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=39",
+  "notes": "配置中心自建：分类+扫码19988网页填网盘Cookie，不再调用崩溃爬虫",
+  "sha256": "219acd2134ee54ead028079bb12cfcecb6475ad6a2a8bdbfa39eceea7a254996"
 }
