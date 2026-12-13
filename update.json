@@ -1,7 +1,7 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=18",
-  "notes": "TMDB横版大屏海报已内置，开箱即用不用填密钥；国产剧横版剧照全屏铺满；评分简介类型自动补全；匹配不到回退主海报羽化",
-  "sha256": "ff3170f5b0eb8e2a8689b94a6792d5065df1976ce5c14920ade3c068c454ed19"
+  "versionCode": 19,
+  "versionName": "2.8",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=19",
+  "notes": "修复检查更新没反应：后台任务通道修复，简介加载一并恢复；更新改走国内CDN更快更稳，失败自动换备用源并提示原因",
+  "sha256": "c5ab2d8659d12e2dfdafc1447341f435a757ba44d7bf03d9556c60b7fa4632fe"
 }
