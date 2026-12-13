@@ -1,7 +1,7 @@
 {
-  "versionCode": 35,
-  "versionName": "4.4",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=35",
-  "notes": "更新循环修复：应用内版本号改读系统真实版本（v4.3包内4.3但界面写死4.2，装完还提示更新、反复下载）；下载只允许一份、进度单条；每次尝试唯一防缓存参数、清旧缓存包；下载后校验SHA-256和安装包版本号，不对就换来源重试，旧包绝不安装",
-  "sha256": "34360ec535145b9b57b5476568857274fce742c5b594c764f7dec1af379d8f92"
+  "versionCode": 36,
+  "versionName": "4.5",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=36",
+  "notes": "接口切换/配置中心空指针根治：新增Application静态上下文（TVBox方式），Init.context永不为空；宿主catvod App父类加载；上下文注入改可赋值类型全覆盖；切换站点重新初始化",
+  "sha256": "13b98fe2a87e2a26a8a87c039db1bf66237705ae7e0220c2eddb26b7e7f14d90"
 }
