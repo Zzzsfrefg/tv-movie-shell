@@ -1,7 +1,7 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=12",
-  "notes": "大屏海报首页：全屏背景海报、分类胶囊、底部大海报排",
-  "sha256": "dbb24ba4a7b9394e5afdd2b7ce58a1fbf321fcdb02f7527ca7c53ad1b84a840a"
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=13",
+  "notes": "大屏海报改版：右侧清晰海报、蓝选中框、海报波浪、分类胶囊可选中、简介补全、主页接口直达",
+  "sha256": "a2e810b081f2cb617ba269e14935e8e08d9d09fbc17f0c3d6b9c9c420ac79a11"
 }
