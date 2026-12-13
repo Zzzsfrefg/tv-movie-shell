@@ -1,7 +1,7 @@
 {
-  "versionCode": 21,
-  "versionName": "3.0",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=21",
-  "notes": "封面修复：失败重试/http升https/占位首字；静置5秒全屏当前大屏海报；海报排下移贴底选中上移不裁切；TMDB标题Logo艺术字跟随选中；简介TMDB中文填充，信息行年份·更新·类型·评分；闪退加固",
-  "sha256": "d8983a907a982b16ad084bae99894339c0798eac6b4c698a191571cd120a5ac8"
+  "versionCode": 22,
+  "versionName": "3.1",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=22",
+  "notes": "检查更新双源对比取最新版，不再漏检；TMDB请求强制IPv4+12秒超时重试，密钥验证不再超时",
+  "sha256": "5bb2d5195f673f6b44f7512754a5a52565b7c4bc9004cebd91fb253a09f35cf8"
 }
