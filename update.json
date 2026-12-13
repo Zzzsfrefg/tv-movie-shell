@@ -1,7 +1,7 @@
 {
-  "versionCode": 40,
-  "versionName": "4.9",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=40",
-  "notes": "配置中心真扫码登录：夸克/UC扫码自动登录，综合设置七项，全部站点可打开",
-  "sha256": "2e191153d863191851436cef63b9d14831a770ea94e0e227e345ad570e3ecfac"
+  "versionCode": 41,
+  "versionName": "5.0",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=41",
+  "notes": "扫码登录后播放修复：Cookie多处同步+爬虫重初始化，百度/哔哩扫码，假选项清除",
+  "sha256": "45f2aa1d12ed1aa4e089c42289ba2e4e1715530ca358f3d4c053024313e4d689"
 }
