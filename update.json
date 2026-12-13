@@ -1,7 +1,7 @@
 {
-  "versionCode": 20,
-  "versionName": "2.9",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=20",
-  "notes": "安全修复：移除内置TMDB密钥，改为扫码导入只存电视本机；设置显示已设置/末4位，可清除，导入自动验证",
-  "sha256": "696c937da10d0aa32139919699121fb6a450fe6a57e1760f5196da7dab4a030c"
+  "versionCode": 21,
+  "versionName": "3.0",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=21",
+  "notes": "封面修复：失败重试/http升https/占位首字；静置5秒全屏当前大屏海报；海报排下移贴底选中上移不裁切；TMDB标题Logo艺术字跟随选中；简介TMDB中文填充，信息行年份·更新·类型·评分；闪退加固",
+  "sha256": "d8983a907a982b16ad084bae99894339c0798eac6b4c698a191571cd120a5ac8"
 }
