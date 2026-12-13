@@ -1,7 +1,7 @@
 {
-  "versionCode": 28,
-  "versionName": "3.7",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=28",
-  "notes": "海报全彩恢复，分类栏被海报排压住时浅色淡化动画；简介三行完整显示不切底、宽度约束不切右；今天看什么徽标放大柔和玻璃融入背景；立即播放选中蓝色未选中深色玻璃；四周安全边距加大无被切感；TMDB无海报剧名评分时豆瓣高清海报与豆瓣评分兜底；静置全屏评分MOVIE DB徽标、背景剧名简介原子同步切换无竖版海报叠加；剧名Logo放大；预取20部加邻居、背景w780更快",
-  "sha256": "c6eda378aa0a3b80d9470c8f1af4e0a486abb4226fdb4089be7eb5eb77aa8a83"
+  "versionCode": 29,
+  "versionName": "3.8",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=29",
+  "notes": "上行报警治理：预取20部改6部并错峰500ms、TMDB预取只发一次搜索请求（选中才补剧名Logo）、豆瓣只在TMDB无海报评分时才查、邻居预取只留左右各1、相邻分类只预取下一个、静置全屏轮播只用缓存零联网、图片连接复用不再每张新建连接、封面失败10分钟负缓存不再反复重试、爬虫本地代理空闲5分钟自动关闭、设置新增网络诊断看本软件上行下行",
+  "sha256": "431623c968c57392ece9dd19060fcbeaa2fd95575ba816da5b87bf6e4a774db0"
 }
