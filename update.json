@@ -1,7 +1,7 @@
 {
-  "versionCode": 24,
-  "versionName": "3.3",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=24",
-  "notes": "爬虫/本地代理只初始化一次，不再加载两遍、加载完闪退；顶部细小「正在准备接口」提示自动消失；首页防重复加载",
-  "sha256": "f6f05da06faf1c7cf5de6886c9b549f4fc552ed5d392606cafd4ff26af18b08c"
+  "versionCode": 25,
+  "versionName": "3.4",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=25",
+  "notes": "更新下载校验失败自动换源重试：镜像缓存旧包校验不符时自动切备用源下载，不再直接报错",
+  "sha256": "02a006357c680866dc53d12bb9b9f94dd02c720d799485e0ab0c41aaeaee0c3c"
 }
