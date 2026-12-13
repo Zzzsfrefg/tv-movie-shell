@@ -1,7 +1,7 @@
 {
-  "versionCode": 27,
-  "versionName": "3.6",
-  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=27",
-  "notes": "分类加载预取前12部TMDB元数据/剧名Logo/横版海报并持久缓存，切换原子同步不延迟；英雄区整体下移不拥挤；静置全屏剧名Logo与海报同步；评分MOVIE DB青色徽标；上键到播放/接口保留选中不跳第一部，标题单槽互斥不重叠；背景底部强渐变海报排清晰；选中海报明亮全彩上浮，未选中淡化降饱和",
-  "sha256": "20a4ddff0ebbc25aca1cc21c94c0d450c6dc3db6b5f993383be59670a2e4f671"
+  "versionCode": 28,
+  "versionName": "3.7",
+  "apkUrl": "https://cdn.jsdelivr.net/gh/Zzzsfrefg/tv-movie-shell@main/TvMovie.apk.b64?v=28",
+  "notes": "海报全彩恢复，分类栏被海报排压住时浅色淡化动画；简介三行完整显示不切底、宽度约束不切右；今天看什么徽标放大柔和玻璃融入背景；立即播放选中蓝色未选中深色玻璃；四周安全边距加大无被切感；TMDB无海报剧名评分时豆瓣高清海报与豆瓣评分兜底；静置全屏评分MOVIE DB徽标、背景剧名简介原子同步切换无竖版海报叠加；剧名Logo放大；预取20部加邻居、背景w780更快",
+  "sha256": "c6eda378aa0a3b80d9470c8f1af4e0a486abb4226fdb4089be7eb5eb77aa8a83"
 }
