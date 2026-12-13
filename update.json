@@ -1,7 +1,7 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=14",
-  "notes": "海报波浪加强、去掉分类横条、返回键回分类栏、排版固定播放按钮、更新下载进度条、豆瓣高清横幅大海报",
-  "sha256": "224330e6ae9d3f5efbb9331e4774e3fd8ac0516653fa5177a2e6c5c124c2adfd"
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apkUrl": "https://raw.githubusercontent.com/Zzzsfrefg/tv-movie-shell/main/TvMovie.apk.b64?v=15",
+  "notes": "修复打开一会儿闪退：降低海报内存、单张背景图、后台异常保护、崩溃自动恢复；大屏海报按屏幕适配铺满、带剧名主海报、约6.5张海报一排",
+  "sha256": "19680fdb1208ab20c58ceb1dd015d84becb75901300e27f081d2246837429da7"
 }
