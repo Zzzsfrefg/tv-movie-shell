@@ -22,7 +22,7 @@ h1{font-size:clamp(56px,10vw,96px);margin:18px 0 0;letter-spacing:.12em;backgrou
 <h2>如何安装</h2><ol><li>按电视位数下载对应APK</li><li>用U盘或手机推送到电视</li><li>在电视文件管理中打开APK安装</li><li>首次打开导入接口即可观看</li></ol>
 <h2>最近更新</h2><ul><li>v8.21.03：Logo主体精准居中，下载改Cloudflare直链</li><li>v8.21.02：Logo精准裁切去白边、圆角，32/64位分包</li><li>v8.21.01：星幕新Logo</li><li>v8.21：更名星幕，开屏标语</li></ul>
 <h2>常见问题</h2><p><b>选32位还是64位？</b>不确定选32位，兼容更广。</p><p><b>提示不兼容？</b>换另一个位数版本。</p><p><b>没有内容？</b>星幕是壳子，需自行导入接口。</p><p><b>如何更新？</b>设置里检查更新，增量补丁快速升级。</p>
-</section><script>
+</section><p style="text-align:center;opacity:.75;font-size:13px">打不开时用备用网址：<a href="https://rawcdn.githack.com/Zzzsfrefg/tv-movie-shell/main/index.html">rawcdn.githack.com/Zzzsfrefg/tv-movie-shell/main/index.html</a></p><script>
 document.querySelectorAll('a[href*="/download/"]').forEach(a=>{a.addEventListener('click',async e=>{
  if(!window.fetch||!window.Blob) return; e.preventDefault();
  const name=a.href.split('/').pop(), old=a.textContent; a.textContent='正在多线下载… 0%';
