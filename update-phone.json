@@ -1,1 +1,1 @@
-{"app": "zero-phone", "versionName": "2.5", "versionCode": 9, "notes": "图标透明角修复、右栏统一、点海报清屏、豆瓣评分竞速、剧名艺术字、开屏无导航栏、我的页删站点与扫码导入并加检查更新。", "url": "https://zero-tv-aco.pages.dev/"}
+{"app": "zero-phone", "versionName": "2.6", "versionCode": 10, "notes": "想看改详情滑出下半屏透明玻璃抽屉（海报不变，含选集与演员头像）、暂无评分完整小字单行、简介旁详情二字删除、开屏导航栏根治隐藏、接口冷启动自动重试、右下角滚动条按住变大拖动快速滚动（阻尼感）、分享带下载链接。", "url": "https://zero-tv-aco.pages.dev/"}
